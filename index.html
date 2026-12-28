@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ministry plan 2027</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#0f3d2b"><meta name="apple-mobile-web-app-title" content="Ministry plan">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a14);--ink:light-dark(#10261c,#e8f2ea);--mute:light-dark(#4b6156,#a3b8ab);--line:light-dark(#d5e0d6,#274035);--deep:light-dark(#0f3d2b,#0a2c1f);--soft:light-dark(#e6f3dc,#17342a);--leaf:#a9dc7d;--hot:light-dark(#c2371c,#ff8f70);--card:light-dark(#fff,#11241b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,4vw,34px)}p{margin:0}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+button,select{font:inherit;color:inherit}
+select{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+.btn{min-height:44px;padding:9px 18px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;color:var(--ink)}
+.btn.go{background:var(--leaf);border-color:var(--leaf);color:#0f3d2b}
+.btn:hover{filter:brightness(.95)}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+[hidden]{display:none!important}
+header{background:var(--deep);color:#fff}
+header .w{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between;padding-block:12px}
+header b{font:400 20px/1.2 "Young Serif",Georgia,serif}
+nav{display:flex;flex-wrap:wrap;gap:2px;margin-inline:-10px}
+nav a{color:#d5ead0;text-decoration:none;font-weight:600;padding:10px;border-bottom:3px solid transparent}
+nav a[aria-current]{color:#fff;border-color:var(--leaf)}
+main{padding-bottom:64px}
+.hero{background:var(--deep);color:#fff;padding-block:clamp(20px,4vw,44px) clamp(28px,4vw,48px)}
+.hero h1{font-size:clamp(32px,6vw,52px);margin:6px 0 10px}
+.hero .meta{color:#cfe5cb}.hero .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin-top:32px;border-bottom:3px solid #4f8a5d;align-items:end}
+.year div{display:grid;gap:4px;justify-items:center;font-size:13px;color:#cfe5cb;padding-bottom:4px}
+.lf{width:min(100%,38px);height:28px;border-radius:2px 70% 2px 70%;background:var(--leaf);color:#0f3d2b;font-size:13px;font-weight:700;text-decoration:none;display:grid;place-items:center}
+.lf.c{background:#ffb39c}.lf.n{background:#2c6148;color:#cfe5cb}.lf:hover{transform:scale(1.12)}.lf.now{outline:3px solid #fff}
+.ses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px 28px;margin-top:16px;max-width:680px}.ses small{display:block;font-size:14px;color:#cfe5cb}.ses b{display:block;font-size:18px}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:#cfe5cb;margin-top:12px}
+.key i{display:inline-block;width:18px;height:13px;border-radius:2px 70% 2px 70%;margin-right:7px}
+section{padding-top:32px}
+.top{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:end;margin-bottom:18px}
+.top input,.pick{max-width:340px}
+input{font:inherit;font-size:16px;min-height:44px;width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+h3.m{font-size:22px;margin:28px 0 2px}.th{color:var(--mute);margin-bottom:8px}
+.row{display:grid;grid-template-columns:64px minmax(0,1.5fr) minmax(0,1fr) 104px;gap:14px;padding:13px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit;align-items:start}
+a.row:hover{background:var(--soft)}
+.d{font:400 24px/1 "Young Serif",Georgia,serif}.d small{display:block;font:600 13px/1.4 Figtree,sans-serif;color:var(--mute)}
+.row strong{display:block;line-height:1.35}.row span,.sm{font-size:14px;color:var(--mute)}
+.tag{font-size:13px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--soft);color:var(--ink);justify-self:end;white-space:nowrap}
+.tag.c{background:light-dark(#ffe0d6,#5a2a1c)}.tag.n{background:var(--line)}
+.fr{display:grid;grid-template-columns:minmax(0,1fr) 148px;gap:14px;align-items:center;border-top:1px solid var(--line)}.fr .row{border:0}.fr .btn{justify-content:center;white-space:nowrap;padding-inline:10px}
+.tu .row{border:0}.tu{border-top:1px solid var(--line)}.tu .ed{border:0;padding:0 0 18px;max-width:420px;margin-left:78px}.tu .btn{justify-self:end}.tu .row{grid-template-columns:64px minmax(0,1fr) minmax(0,1fr) 104px 96px}
+.past{opacity:.6}
+.det{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;padding-top:28px;align-items:start}
+.sheet p{max-width:68ch}.sheet .aim{font-size:18px;margin-bottom:18px}
+.sheet h3{font-size:21px;margin:24px 0 6px}.sheet ul,.sheet ol{margin:0;padding-left:22px}.sheet li{margin:4px 0;max-width:66ch}
+.pray{background:var(--soft);border-radius:12px;padding:4px 22px 20px;margin-top:26px}
+aside{display:grid;gap:18px}aside dl{margin:0}aside dt{font-size:14px;color:var(--mute)}aside dd{margin:0 0 12px;font-weight:600}
+.ed{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:16px}.ed label{font-size:14px;color:var(--mute);display:grid;gap:4px}
+.warn{color:var(--hot);font-size:14px;font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sun{border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px}
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px 18px;margin-top:10px}
+.parts div{font-size:15px;font-weight:600}.hp{background:var(--soft);border-radius:8px;padding:10px 14px;margin-top:14px}.parts small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left;font-weight:600}th{font-size:13px;color:var(--mute);vertical-align:bottom}
+#msg{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:8px;max-width:92vw;z-index:5}
+@media(max-width:760px){.tu .row{grid-template-columns:52px minmax(0,1fr)}.tu .btn{justify-self:start}.tu .ed{margin-left:66px}.fr{grid-template-columns:minmax(0,1fr);gap:0}.fr .btn{margin:0 0 14px 66px;justify-self:start}nav{margin-inline:-7px}nav a{font-size:15px;padding:10px 7px}.det{grid-template-columns:minmax(0,1fr);gap:28px}.row{grid-template-columns:52px minmax(0,1fr)}.row>:nth-child(n+3){grid-column:2;justify-self:start}.lf{height:24px;font-size:13px}.year{gap:2px;font-size:12px}.sun{grid-template-columns:52px minmax(0,1fr)}.year div{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="w"><b>Ministry plan 2027</b><nav aria-label="Views"><a href="#home">Home</a><a href="#tuesdays">Tuesdays</a><a href="#fridays">Fridays</a><a href="#sundays">Sundays</a><a href="#my-turns">My turns</a><a href="#totals">Totals</a></nav></div></header>
+<main id="app"><div class="w"><section><p>Loading the plan…</p></section></div></main>
+<div id="msg" role="status" hidden></div>
+<script>
+{
+const $=i=>document.getElementById(i),app=$('app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const PARTS=['Time of Dominion','GHS I','STS','Q&A/Summary','Intercessory Prayers','Announcement/Bible Reading/Giving','Praise Worship','GHS II/Choir Song','Sermon + Prayer','Closing'];
+const TIMES=['09:30 - 10:00','10:00 - 10:10','10:10 - 10:40','10:40 - 10:55','10:55 - 11:05','11:05 - 11:15','11:15 - 11:35','11:35 - 11:45','11:45 - 12:30','12:00 - 12:35'];
+const FNAMES=['Pastor Banjo','Bro Kobi','Sis Dorcas','Sis Felicia','Sis Ife','Sis Iye','Sis Jackline','Sis Kate','Sis Rose','Sis Sophia'];
+const TOPEN=['Sis Jackline','Sis Iye','Sis Sophia','Sis Arit','Sis Helen'],TFAC=['Bro Kobi','Sis Kate','Sis Iye','Sis Helen','Sis Arit','Pastor Banjo'];
+const HELP=[['Housekeeping',['Bro Chris','Bro Nicolas','Sis Charity','Sis Mercy']],['Ushers',['Sis Rosemary','Bro Nicolas','Sis Nkechi','Bro Emmanuel']],['Children',['Sis Bello','Sis Ife']],['Youths',['Sis Christabel']],['Media & Electronics',['Bro Toine','Bro Kobi','Bro Othniel']]];
+const NAMES=[...new Set([...FNAMES,'Bro Simon','Bro Stanley','Sis Arit','Sis Helen',...HELP.flatMap(h=>h[1])])].sort().concat('Choir'),STAT=['Meeting','To confirm','No meeting'];
+const D=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const long=s=>{const d=D(s);return `${['Sunday','','Tuesday','','','Friday'][d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
+const now=new Date(),today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+const cls=f=>f.status==='To confirm'?'c':f.status==='No meeting'?'n':'';
+const day=s=>`<div class="d">${D(s).getDate()}<small>${MON[D(s).getMonth()].slice(0,3)}</small></div>`;
+const SES=['Opening prayers, praise and worship and testimonies','Exhortation and prayers'];
+const full=f=>[f.s1,f.s2].map((n,i)=>`<div><small>Session ${i+1}, 30 mins</small>${SES[i]}<b>${esc(n||'Open')}</b></div>`).join('');
+const ppl=f=>f.s1||f.s2?`Session 1: ${esc(f.s1||'open')}<br>Session 2: ${esc(f.s2||'open')}`:'';
+let base=[],F=[],S=[],baseT=[],T=[],over={},overT={},db=null,dl=null,can=false,edit=null,q='',me='';
+try{me=localStorage.getItem('me')||''}catch{}
+const say=(t,ms=3500)=>{const m=$('msg');m.textContent=t;m.hidden=false;clearTimeout(say.t);say.t=setTimeout(()=>m.hidden=true,ms)};
+const merge=()=>{F=base.map(f=>{const o=over[f.date];if(!o)return f;const n=v=>FNAMES.includes(v)?v:'';return{...f,s1:n(o.s1),s2:n(o.s2),status:STAT.includes(o.status)?o.status:f.status}});
+ T=baseT.map(t=>{const o=overT[t.date];return o?{...t,s1:TOPEN.includes(o.s1)?o.s1:'',s2:TFAC.includes(o.s2)?o.s2:'',status:STAT.includes(o.status)?o.status:t.status}:t})};
+const next=a=>a.find(x=>x.date>=today&&x.status!=='No meeting');
+const page=()=>location.hash.slice(1)||'home';
+
+const V={
+home(){
+ const f=next(F),s=next(S),t=next(T);
+ const yr=MON.map((m,i)=>`<div>${F.filter(x=>D(x.date).getMonth()===i).map(x=>`<a class="lf ${cls(x)} ${f&&x.date===f.date?'now':''}" href="#f-${x.date}" title="${esc(long(x.date)+': '+x.topic)}">${D(x.date).getDate()}</a>`).join('')}<span>${m.slice(0,innerWidth<700?1:3)}</span></div>`).join('');
+ return `<div class="hero"><div class="w">${f?`<p class="meta">Next prayer meeting: ${long(f.date)}</p><h1>${esc(f.topic)}</h1><p class="meta">${esc(f.text)}</p><div class="ses">${full(f)}</div><div class="acts"><a class="btn go" href="#f-${f.date}">Open the outline</a></div>`:'<h1>All 2027 Fridays are past</h1>'}
+ <div class="year">${yr}</div><p class="key"><span><i style="background:#a9dc7d"></i>Meeting</span><span><i style="background:#ffb39c"></i>Vigil night, to confirm</span><span><i style="background:#2c6148"></i>No meeting</span></p></div></div>
+ <div class="w">${t?`<section><h2>Next Tuesday</h2>${tues(t,1)}</section>`:''}<section>${s?`<h2>Next Sunday</h2>${sunday(s)}`:''}</section></div>`},
+tuesdays(){return `<div class="w"><section><h2>Tuesday meetings</h2><p class="th">Opening prayer, about 10 minutes. After the recorded message, the facilitator leads the discussion and closing prayer, about 15 minutes.</p>${MON.map((m,i)=>`<h3 class="m">${m}</h3>${T.filter(x=>D(x.date).getMonth()===i).map(x=>tues(x)).join('')}`).join('')}</section></div>`},
+fridays(){
+ return `<div class="w"><section><div class="top"><div><h2>Friday prayer meetings</h2><p class="th">Open a Friday to read its outline, or download it as a one-page PDF.</p><p><b>Session 1 (30 mins):</b> ${SES[0]}<br><b>Session 2 (30 mins):</b> ${SES[1]}</p></div><input id="q" type="search" placeholder="Search topic, text or name" aria-label="Search Fridays" value="${esc(q)}"></div><div id="fl">${flist()}</div></section></div>`},
+sundays(){return `<div class="w"><section><h2>Sunday services</h2><p class="th">52 services, 09:30 to 12:35. The teams that serve every Sunday are in the shaded box under each service.</p><div class="pick"><select id="mo" aria-label="Go to month"><option value="">Go to month…</option>${MON.map((m,i)=>`<option value="${i}">${m}</option>`).join('')}</select></div>${MON.map((m,i)=>`<h3 class="m" id="s${i}">${m}</h3>${S.filter(x=>D(x.date).getMonth()===i).map(x=>sunday(x)).join('')}`).join('')}</section></div>`},
+'my-turns'(){
+ const list=!me?[]:[...T.filter(t=>t.status!=='No meeting'&&(t.s1===me||t.s2===me)).map(t=>({d:t.date,k:'Tuesday',p:[t.s1===me&&'Opening prayer',t.s2===me&&'Facilitator and closing prayer'].filter(Boolean).join(', '),t:'',st:t.status})),...F.filter(f=>f.status!=='No meeting'&&(f.s1===me||f.s2===me)).map(f=>({d:f.date,k:'Friday',p:[f.s1===me&&'Session 1: '+SES[0]+' (30 mins)',f.s2===me&&'Session 2: '+SES[1]+' (30 mins)'].filter(Boolean).join(', '),t:f.topic,st:f.status,h:'#f-'+f.date})),...S.map(s=>({d:s.date,k:'Sunday',p:[...PARTS.filter((_,i)=>s.who[i]===me),...HELP.filter(h=>s.who[0]!=='Combined service'&&h[1].includes(me)).map(h=>h[0])].join(', '),t:s.who[2]===me?'STS '+s.sts:'',st:''})).filter(x=>x.p)].sort((a,b)=>a.d<b.d?-1:1);
+ return `<div class="w"><section><h2>My turns</h2><p class="th">Pick a name to see every Tuesday, Friday and Sunday that person is on.</p><div class="pick"><select id="me" aria-label="Name"><option value="">Choose a name…</option>${NAMES.map(n=>`<option ${n===me?'selected':''}>${n}</option>`).join('')}</select></div>${me?`<h3 class="m">${['Tuesday','Friday','Sunday'].map(k=>[list.filter(x=>x.k===k).length,k]).map(([n,k])=>`${n} ${k}${n===1?'':'s'}`).join(', ')}</h3>`:''}${list.map(x=>`<${x.h?`a href="${x.h}"`:'div'} class="row ${x.d<today?'past':''}">${day(x.d)}<div><strong>${esc(x.p)}</strong><span>${esc(x.t)}</span></div><div><span>${x.k}</span></div>${x.st==='To confirm'?'<div class="tag c">To confirm</div>':'<div></div>'}</${x.h?'a':'div'}>`).join('')}</section></div>`},
+totals(){
+ const live=F.filter(f=>f.status!=='No meeting'),c=(n,k)=>live.filter(f=>f[k]===n).length;
+ const ix=[0,1,2,3,4,5,8,9],sn=NAMES.filter(n=>n!=='Choir'&&S.some(s=>s.who.includes(n)));
+ const lt=T.filter(t=>t.status!=='No meeting'),ct=(n,k)=>lt.filter(t=>t[k]===n).length,tn=[...new Set([...TOPEN,...TFAC])];
+ return `<div class="w"><section><h2>Tuesday turns per person</h2><p class="th">${lt.length} Tuesdays counted.</p><div class="scroll"><table><thead><tr><th>Person<th>Opening prayer<th>Facilitator<th>Total</thead><tbody>${tn.map(n=>`<tr><td>${n}<td>${ct(n,'s1')}<td>${ct(n,'s2')}<td>${ct(n,'s1')+ct(n,'s2')}`).join('')}</tbody></table></div></section><section><h2>Friday turns per person</h2><p class="th">${live.length} Fridays counted. Fridays with no meeting are left out.</p><div class="scroll"><table><thead><tr><th>Person<th>Session 1: ${SES[0]}<th>Session 2: ${SES[1]}<th>Total</thead><tbody>${FNAMES.map(n=>`<tr><td>${n}<td>${c(n,'s1')}<td>${c(n,'s2')}<td>${c(n,'s1')+c(n,'s2')}`).join('')}</tbody></table></div></section><section><h2>Sunday teams</h2><p class="th">These people serve every Sunday, apart from combined services.</p><div class="parts hp" style="max-width:800px">${HELP.map(h=>`<div><small>${esc(h[0])}</small>${h[1].join('<br>')}</div>`).join('')}</div></section><section><h2>Sunday turns per person</h2><p class="th">Combined services are not counted.</p><div class="scroll"><table style="min-width:860px"><thead><tr><th>Person${ix.map(i=>`<th>${esc(PARTS[i])}`).join('')}<th>Total</thead><tbody>${sn.map(n=>{const v=ix.map(i=>S.filter(s=>s.who[i]===n).length);return `<tr><td>${n}${v.map(x=>`<td>${x}`).join('')}<td>${v.reduce((a,b)=>a+b)}`}).join('')}</tbody></table></div></section></div>`}
+};
+const flist=()=>{const t=q.toLowerCase(),a=F.filter(f=>!t||[f.topic,f.text,f.s1,f.s2,f.theme,f.status,f.notes,long(f.date)].join(' ').toLowerCase().includes(t));
+ return a.length?MON.map((m,i)=>{const r=a.filter(x=>D(x.date).getMonth()===i);return r.length?`<h3 class="m">${m}</h3><p class="th">${esc(r[0].theme)}</p>${r.map(f=>`<div class="fr"><a class="row ${f.date<today?'past':''}" href="#f-${f.date}">${day(f.date)}<div><strong>${esc(f.topic)}</strong><span>${esc(f.text)}</span></div><div><span>${ppl(f)}</span></div><div class="tag ${cls(f)}">${f.status}</div></a>${dl&&f.pts?`<button class="btn" data-pdf="${f.date}" aria-label="Download PDF: ${esc(f.topic)}">Download PDF</button>`:''}</div>`).join('')}`:''}).join(''):'<p style="padding:24px 0">No Friday matches that search.</p>'};
+const opts=(l,v,b)=>`${b?'<option value="">Open</option>':''}${l.map(n=>`<option ${n===v?'selected':''}>${n}</option>`).join('')}`;
+const tues=(t,ro)=>{const e=!ro&&edit&&edit.k==='tuesdays'&&edit.date===t.date?edit:null,off=t.status==='No meeting';
+ return `<div class="tu ${t.date<today?'past':''}"><div class="row">${day(t.date)}${off?'<div><strong>No meeting</strong></div><div></div>':`<div><span>Opening prayer</span><strong>${esc(t.s1||'Open')}</strong></div><div><span>Facilitator and closing prayer</span><strong>${esc(t.s2||'Open')}</strong></div>`}<div class="tag ${cls(t)}">${t.status}</div>${can&&!ro&&!e?`<button class="btn" data-tu="${t.date}" aria-label="Change ${long(t.date)}">Change</button>`:'<div></div>'}${t.notes?`<div class="sm" style="grid-column:2/-1">${esc(t.notes)}</div>`:''}</div>${e?`<div class="ed"><label>Opening prayer<select id="e1">${opts(TOPEN,e.s1,1)}</select></label><label>Facilitator<select id="e2">${opts(TFAC,e.s2,1)}</select></label><label>Status<select id="es">${opts(STAT,e.status)}</select></label><p class="warn" id="ew">${esc(issue(t,e))}</p><div class="pn"><button class="btn go" id="sv">Save</button><button class="btn" id="cx">Cancel</button></div></div>`:''}</div>`};
+const sunday=s=>{const comb=s.who[0]==='Combined service';return `<div class="sun ${s.date<today?'past':''}">${day(s.date)}<div>${s.occ?`<strong>${esc(s.occ)}</strong>`:''}<p class="sm">${s.ststext?`STS ${esc(s.sts)} (${esc(s.ststext)})`:esc(s.sts)}${s.hymn?`<br>Hymn ${esc(s.hymn)}`:''}</p>${comb?'<p style="margin-top:8px"><b>Combined service</b></p>':`<div class="parts">${PARTS.map((p,i)=>`<div><small>${esc(p)}, ${TIMES[i]}</small>${esc(s.who[i])}</div>`).join('')}</div>`}${comb?'':`<div class="parts hp">${HELP.map(h=>`<div><small>${esc(h[0])}</small>${h[1].join('<br>')}</div>`).join('')}</div>`}</div></div>`};
+const issue=(f,e)=>{const r=[];if(e.status==='No meeting')return'';
+ if(e.s1&&e.s1===e.s2)r.push(`${e.s1} has both parts on this evening.`);
+ if([e.s1,e.s2].includes('Sis Ife')){if(/Children Revival/.test(f.notes))r.push('Sis Ife has the Children Revival Service this evening.');if(/Summer School/.test(f.notes))r.push('Sis Ife has the Children Summer School this week.')}
+ return r.join(' ')};
+const detail=d=>{const i=F.findIndex(f=>f.date===d),f=F[i];if(!f)return V.fridays();
+ const e=edit&&edit.k==='fridays'&&edit.date===d?edit:null,op=opts;
+ return `<div class="hero"><div class="w"><p class="meta">${long(d)}</p><h1>${esc(f.topic)}</h1><p class="meta">${esc(f.text)}</p>${f.pts&&dl?`<div class="acts"><button class="btn go" data-pdf="${d}">Download PDF</button></div>`:''}</div></div>
+ <div class="w"><div class="det"><article class="sheet">${f.pts?`<p class="aim">${esc(f.aim)}</p><p>${esc(f.intro)}</p>${f.pts.map((p,n)=>`<h3>${n+1}. ${esc(p.h)}</h3><ul>${p.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join('')}<h3>Conclusion</h3><p>${esc(f.close)}</p><div class="pray"><h3>Prayer points</h3><ol>${f.pray.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>`:`<p class="aim">There is no prayer meeting on this Friday.</p>`}</article>
+ <aside><dl><dt>Session 1 (30 mins): ${SES[0]}</dt><dd>${esc(f.s1||'None')}</dd><dt>Session 2 (30 mins): ${SES[1]}</dt><dd>${esc(f.s2||'None')}</dd><dt>Status</dt><dd>${f.status}</dd>${f.notes?`<dt>Notes</dt><dd style="font-weight:400">${esc(f.notes)}</dd>`:''}</dl>
+ ${can?(e?`<div class="ed"><label>Session 1<select id="e1">${op(FNAMES,e.s1,1)}</select></label><label>Session 2<select id="e2">${op(FNAMES,e.s2,1)}</select></label><label>Status<select id="es">${op(STAT,e.status)}</select></label><p class="warn" id="ew">${esc(issue(f,e))}</p><div class="pn"><button class="btn go" id="sv">Save</button><button class="btn" id="cx">Cancel</button></div></div>`:`<button class="btn" id="ch" style="justify-self:start">Change people or status</button>`):''}
+ <div class="pn">${F[i-1]?`<a class="btn" href="#f-${F[i-1].date}">Previous</a>`:''}${F[i+1]?`<a class="btn" href="#f-${F[i+1].date}">Next</a>`:''}</div></aside></div></div>`};
+const show=()=>{const p=page(),d=p.startsWith('f-')?p.slice(2):'';app.innerHTML=d?detail(d):(V[p]||V.home)();
+ document.querySelectorAll('nav a').forEach(a=>{const h=a.hash.slice(1);(h===p||(d&&h==='fridays')||(h==='home'&&!V[p]&&!d))?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')})};
+
+/* One outline on one A4 page: the text size steps down until it all fits. */
+const lib=()=>window.jspdf?Promise.resolve():lib.p||(lib.p=new Promise((ok,no)=>{const s=document.createElement('script');s.src='jspdf.umd.min.js';s.onload=ok;s.onerror=()=>{lib.p=null;no(Error('lib'))};document.head.append(s)}));
+const sheet=(p,f)=>{const L=17,W=176,END=284;
+ const run=(k,dry)=>{let y=0;
+  const t=(s,z,o={})=>{const x=o.x??L,w=o.w??W-(x-L);p.setFont(o.f||'helvetica',o.b||'normal');p.setFontSize(z*k);const ls=p.splitTextToSize(s,w),h=z*k*.3528*(o.lh||1.28);if(!dry){p.setTextColor(...(o.c||[24,38,30]));if(o.n)p.text(o.n,x-(o.g||5),y+z*k*.33);ls.forEach((l,i)=>p.text(l,x,y+z*k*.33+i*h))}y+=ls.length*h+(o.a??1)*k};
+  if(!dry){p.setFillColor(15,61,43);p.rect(0,0,210,19,'F');p.setFont('helvetica','bold');p.setFontSize(10.5);p.setTextColor(255);p.text('Friday Prayer Meeting',L,8.5);p.setFont('helvetica','normal');p.text(long(f.date),193,8.5,{align:'right'});p.setFontSize(9);p.setTextColor(205,230,200);p.text(f.theme,L,14.2)}
+  y=25;t(f.topic,21,{f:'times',b:'bold',c:[15,61,43],lh:1.12,a:1.5});
+  t('Text: '+f.text,11.5,{b:'bold',a:.8});[f.s1,f.s2].forEach((n,i)=>t(`Session ${i+1} (30 mins), ${SES[i]}: ${n||'open'}`,9.5,{c:[85,105,93],a:i?3:.3}));
+  t(f.aim,10.5,{b:'italic',a:2.6});t(f.intro,10.5,{a:3});
+  f.pts.forEach((o,i)=>{t(`${i+1}. ${o.h}`,12.5,{b:'bold',c:[15,61,43],a:.8});o.s.forEach(s=>t(s,10.5,{x:L+9,n:'\u2022',g:4,a:.5}));y+=2*k});
+  t('Conclusion',12.5,{b:'bold',c:[15,61,43],a:.8});t(f.close,10.5,{a:4});
+  const y0=y,pr=()=>{y=y0+4*k;t('Prayer points',12.5,{x:L+5,b:'bold',c:[15,61,43],a:1.2});f.pray.forEach((s,i)=>t(s,10.5,{x:L+12,w:W-18,n:`${i+1}.`,g:6,a:.8}));y+=2.5*k};
+  if(!dry){const d=dry;dry=1;pr();const h=y-y0;dry=d;p.setFillColor(230,243,220);p.roundedRect(L,y0,W,h,3,3,'F')}pr();return y};
+ let k=1.34;while(k>.72&&run(k,1)>END)k-=.02;const y=run(k,0);p.setFont('helvetica','normal');p.setFontSize(8);p.setTextColor(110,128,117);p.text('Ministry plan 2027, Antwerp',L,291);return{k,y}};
+const make=async fs=>{await lib();const p=new window.jspdf.jsPDF({unit:'mm',format:'a4',compress:true});const r=fs.map((f,i)=>{if(i)p.addPage();return sheet(p,f)});return{p,r}};
+const save=async(fs,name)=>{try{say('Preparing the PDF…');const{p}=await make(fs);await dl.save({filename:name,data:p.output('blob')});say('PDF saved.')}catch(e){say(e?.code==='declined'?'Download cancelled.':e?.code==='host_unavailable'?'This app cannot save files. Open the page in a browser.':'The PDF could not be saved. Please try again.')}};
+window.__make=async()=>{const{p,r}=await make(F.filter(f=>f.pts));return{r,n:p.getNumberOfPages(),b:p.output('datauristring')}};
+
+app.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;
+ if(b.dataset.pdf){const f=F.find(x=>x.date===b.dataset.pdf);save([f],`Friday outline ${f.date}.pdf`)}
+ else if(b.id==='ch'){const f=F.find(x=>x.date===page().slice(2));edit={k:'fridays',date:f.date,s1:f.s1,s2:f.s2,status:f.status};show();$('e1').focus()}
+ else if(b.dataset.tu){const t=T.find(x=>x.date===b.dataset.tu);edit={k:'tuesdays',date:t.date,s1:t.s1,s2:t.s2,status:t.status};show();$('e1').focus()}
+ else if(b.id==='cx'){edit=null;show()}
+ else if(b.id==='sv'){const e={...edit};b.disabled=true;try{await db.doc(e.k+'/'+e.date).set({s1:e.s1,s2:e.s2,status:e.status,updatedAt:new Date().toISOString()});(e.k==='tuesdays'?overT:over)[e.date]=e;edit=null;merge();show();say('Saved.')}catch{b.disabled=false;say('Not saved. Check your connection, or ask the owner for edit access.')}}});
+app.addEventListener('change',ev=>{const t=ev.target;
+ if(t.id==='me'){me=t.value;try{localStorage.setItem('me',me)}catch{}show();$('me').focus()}
+ else if(t.id==='mo'&&t.value)$('s'+t.value).scrollIntoView();
+ else if(edit&&['e1','e2','es'].includes(t.id)){edit[{e1:'s1',e2:'s2',es:'status'}[t.id]]=t.value;$('ew').textContent=issue((edit.k==='tuesdays'?T:F).find(f=>f.date===edit.date),edit)}});
+app.addEventListener('input',ev=>{if(ev.target.id==='q'){q=ev.target.value;$('fl').innerHTML=flist()}});
+addEventListener('hashchange',()=>{if(edit&&page()!==(edit.k==='fridays'?'f-'+edit.date:edit.k))edit=null;show();scrollTo(0,0)});
+const soft=()=>{if(!edit&&document.activeElement?.id!=='q')show()};
+const boot=async d=>{
+ if(d?.edit)edit=d.edit;if(d?.q)q=d.q;
+ try{[base,S,baseT]=await Promise.all(['fridays.json','sundays.json','tuesdays.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()})))}catch{app.innerHTML='<div class="w"><section><p>The plan could not be loaded. Reload the page to try again.</p></section></div>';return}
+ merge();show();
+ const use=n=>window.claude?.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+ dl={save:async({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)}};soft();
+ navigator.serviceWorker?.register('sw.js').catch(()=>{});
+ db=await use('db');if(!db)return;
+ use('user').then(async u=>{can=u?(await u.can('data.write'))!==false&&(await u.canEdit())===true:false;soft()});
+ db.collection('tuesdays').onSnapshot(s=>{overT={};s.docs.forEach(x=>overT[x.id]=x.data());merge();soft()},()=>{});
+ db.collection('fridays').onSnapshot(s=>{over={};s.docs.forEach(x=>over[x.id]=x.data());merge();soft()},()=>say('Live changes could not be loaded. Showing the saved plan.'));
+};
+window.claude?.hot?.snapshot?.(()=>({edit,q}));
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script></body></html>
