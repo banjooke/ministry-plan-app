@@ -77,9 +77,9 @@ const MON=['January','February','March','April','May','June','July','August','Se
 const PARTS=['Time of Dominion','GHS I','STS','Q&A/Summary','Intercessory Prayers','Announcement/Bible Reading/Giving','Praise Worship','GHS II/Choir Song','Sermon + Prayer','Closing'];
 const TIMES=['09:30 - 10:00','10:00 - 10:10','10:10 - 10:40','10:40 - 10:55','10:55 - 11:05','11:05 - 11:15','11:15 - 11:35','11:35 - 11:45','11:45 - 12:30','12:00 - 12:35'];
 const FNAMES=['Pastor Banjo','Bro Kobi','Sis Dorcas','Sis Felicia','Sis Ife','Sis Iye','Sis Jackline','Sis Kate','Sis Rose','Sis Sophia'];
-const TOPEN=['Sis Jackline','Sis Iye','Sis Sophia','Sis Arit','Sis Helen'],TFAC=['Bro Kobi','Sis Kate','Sis Iye','Sis Helen','Sis Arit','Pastor Banjo'];
+const TOPEN=['Sis Jackline','Sis Iye','Sis Sophia'],TFAC=['Bro Kobi','Sis Kate','Pastor Banjo','Sis Iye','Sis Ife'];
 const HELP=[['Housekeeping',['Bro Chris','Bro Nicolas','Sis Charity','Sis Mercy']],['Ushers',['Sis Rosemary','Bro Nicolas','Sis Nkechi','Bro Emmanuel']],['Children',['Sis Bello','Sis Ife']],['Youths',['Sis Christabel']],['Media & Electronics',['Bro Toine','Bro Kobi','Bro Othniel']]];
-const NAMES=[...new Set([...FNAMES,'Bro Simon','Bro Stanley','Sis Arit','Sis Helen',...HELP.flatMap(h=>h[1])])].sort().concat('Choir'),STAT=['Meeting','To confirm','No meeting'];
+const NAMES=[...new Set([...FNAMES,'Bro Simon','Bro Stanley','Sis Helen',...HELP.flatMap(h=>h[1])])].sort().concat('Choir'),STAT=['Meeting','To confirm','No meeting'];
 const D=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const long=s=>{const d=D(s);return `${['Sunday','','Tuesday','','','Friday'][d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
 const now=new Date(),today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
@@ -124,7 +124,7 @@ const tues=(t,ro)=>{const e=!ro&&edit&&edit.k==='tuesdays'&&edit.date===t.date?e
 const sunday=s=>{const comb=s.who[0]==='Combined service';return `<div class="sun ${s.date<today?'past':''}">${day(s.date)}<div>${s.occ?`<strong>${esc(s.occ)}</strong>`:''}<p class="sm">${s.ststext?`STS ${esc(s.sts)} (${esc(s.ststext)})`:esc(s.sts)}${s.hymn?`<br>Hymn ${esc(s.hymn)}`:''}</p>${comb?'<p style="margin-top:8px"><b>Combined service</b></p>':`<div class="parts">${PARTS.map((p,i)=>`<div><small>${esc(p)}, ${TIMES[i]}</small>${esc(s.who[i])}</div>`).join('')}</div>`}${comb?'':`<div class="parts hp">${HELP.map(h=>`<div><small>${esc(h[0])}</small>${h[1].join('<br>')}</div>`).join('')}</div>`}</div></div>`};
 const issue=(f,e)=>{const r=[];if(e.status==='No meeting')return'';
  if(e.s1&&e.s1===e.s2)r.push(`${e.s1} has both parts on this evening.`);
- if([e.s1,e.s2].includes('Sis Ife')){if(/Children Revival/.test(f.notes))r.push('Sis Ife has the Children Revival Service this evening.');if(/Summer School/.test(f.notes))r.push('Sis Ife has the Children Summer School this week.')}
+ if([e.s1,e.s2].includes('Sis Ife')){if(/Children Revival/.test(f.notes))r.push('Sis Ife has the Children Revival Service this evening.');if(/Children Bible Study/.test(f.notes))r.push('Sis Ife may be needed for the Children Bible Study today.');if(/Summer School/.test(f.notes))r.push('Sis Ife has the Children Summer School this week.')}
  return r.join(' ')};
 const detail=d=>{const i=F.findIndex(f=>f.date===d),f=F[i];if(!f)return V.fridays();
  const e=edit&&edit.k==='fridays'&&edit.date===d?edit:null,op=opts;
